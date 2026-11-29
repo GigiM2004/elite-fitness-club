@@ -238,3 +238,13 @@ Tarayıcı doğrulaması: ana sayfada `ef-project-links` / GitHub metni yok; "De
 
 Son doğrulama: lint 59/0, smoke 210/210, regression 19/19, HTTP 140/140. SQL dump ve WXR yenilendi.
 Final: cleaned — github_url/envato_url içeren 2 çöp kutusu customize_changeset kaydı silindi; SQL dump ve WXR (185 item) artık bu alanları hiç içermiyor.
+
+Kullanıcı: "projeyi githuba nasıl ekliyecegim?" → brainstorming ile A/B/C kapsamı sunuldu; kullanıcı "A seçeneği, ama bilgilerimi koruyarak. DB şifresi falan onları dışla" dedi. writing-plans ile `docs/superpowers/plans/2026-11-29-github-publish.md` yazıldı.
+
+Final: added — Git for Windows 2.56.1 winget ile kuruldu; depo `C:\xampp\htdocs\proje` içinde `git init -b main` ile oluşturuldu, kimlik `GigiM2004 <GigiM2004@users.noreply.github.com>` (kişisel e-posta yok).
+Final: updated — `.gitignore` WordPress çekirdeğini (`wp-admin/`, `wp-includes/`, kök `wp-*.php`, varsayılan temalar/eklentiler), `wp-config.php`, `.htaccess`, log ve geçici dosyaları dışlıyor.
+Final: verified — `git ls-files` = 150 dosya / 13.4 MB; wp-config.php, .htaccess, wp-admin, wp-includes, kök wp-*.php için 0 eşleşme; SQL dump, WXR, tema, eklenti, README mevcut.
+Final: pushed — uzak depodaki tek README ile birleştirildi (yerel README korundu); `main` dalı `origin/main` ile eşleşti. Commit'ler: `51c6a4e` (teslim dosyaları), `59197da` (README birleştirme), `d9fe470` (README GitHub bölümü güncellendi).
+Final: updated — README'deki eski "Git kurulu değildir / git init" talimatları gerçek push akışıyla değiştirildi.
+
+GitHub: https://github.com/GigiM2004/elite-fitness-club — 4 commit, klasörler: database, docs, exports, tests, wp-content, .gitignore, README.md. Yerel XAMPP dosyaları ve DB değişmedi.
