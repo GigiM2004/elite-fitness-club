@@ -46,17 +46,15 @@ powershell -File tests\http-smoke.ps1
 
 ## GitHub
 
-**Repo:** https://github.com/GigiM2004/elite-fitness-club
+**Repo:** https://github.com/GigiM2004/elite-fitness-club (dal: `main`)
 
-Bu makinede Git kurulu değildir. Kurulum sonrası:
+Depo yayında; WordPress çekirdeği, `wp-config.php` (DB bilgileri) ve `.htaccess` dahil edilmedi. Yerel değişiklikleri göndermek için:
 
 ```cmd
-git init
+cd C:\xampp\htdocs\proje
 git add .
-git commit -m "Initial commit: Elite Fitness Club WordPress project"
-git remote add origin https://github.com/GigiM2004/elite-fitness-club.git
-git branch -M main
-git push -u origin main
+git commit -m "açıklama"
+git push
 ```
 
 Lisans: GNU GPL v2 veya üzeri (WordPress uyumu).
