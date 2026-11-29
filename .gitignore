@@ -1,0 +1,24 @@
+# Yerel kimlik bilgileri / sunucu ayarları — asla gönderilmez
+wp-config.php
+.htaccess
+*.log
+wp-content/debug.log
+
+# WordPress çekirdeği — teslim paketiyle gönderilmez
+/wp-admin/
+/wp-includes/
+/wp-content/upgrade/
+/wp-content/languages/
+/wp-content/index.php
+/wp-content/themes/twenty*/
+/wp-content/plugins/akismet/
+/wp-content/plugins/hello.php
+/*.php
+/license.txt
+/readme.html
+
+# Geçici / sistem dosyaları
+node_modules/
+.DS_Store
+Thumbs.db
+tests/*.tmp

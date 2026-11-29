@@ -1,0 +1,9 @@
+.ef-sortable-list { list-style: none; margin: 10px 0 0; padding: 0; border: 1px solid #ddd; border-radius: 4px; }
+.ef-sortable-list li {
+    display: flex; align-items: center; gap: 8px;
+    padding: 9px 10px; background: #fff; border-bottom: 1px solid #eee;
+    font-size: 12px; cursor: default;
+}
+.ef-sortable-list li:last-child { border-bottom: 0; }
+.ef-sort-handle { cursor: move; color: #a0a5aa; font-size: 16px; line-height: 1; user-select: none; }
+.ef-sortable-list li:hover { background: #f7f7f7; }

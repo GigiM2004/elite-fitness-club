@@ -1,0 +1,34 @@
+.ef-meta-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.ef-meta-field { margin: 0 0 14px; }
+.ef-meta-field label strong { display: inline-block; margin-bottom: 6px; }
+.ef-meta-field input[type="text"], .ef-meta-field input[type="number"], .ef-meta-field input[type="time"], .ef-meta-field textarea, .ef-meta-field select { width: 100%; max-width: 100%; }
+.ef-repeater-rows { margin-bottom: 8px; }
+.ef-repeater-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; padding: 10px; margin-bottom: 8px; background: #f6f6f6; border: 1px solid #dcdcdc; border-radius: 6px; }
+.ef-repeater-row label { flex: 1 1 140px; margin: 0; font-size: 12px; }
+.ef-repeater-row input, .ef-repeater-row select { width: 100%; margin-top: 4px; }
+.ef-repeater-row { cursor: grab; }
+.ef-repeater-controls { display: flex; gap: 4px; align-self: flex-end; }
+.ef-repeater-controls .button { min-width: 30px; padding: 2px 6px; }
+.ef-repeater-remove { color: #b32d2e; }
+.ef-field-help { display: block; color: #757575; font-size: 12px; font-style: italic; }
+.ef-gallery-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 4px; }
+.ef-gallery-files { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.ef-gallery-previews { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; padding: 0; }
+.ef-gallery-previews li { position: relative; width: 90px; height: 90px; border: 1px solid #dcdcdc; border-radius: 6px; overflow: visible; cursor: move; background: #fff; }
+.ef-gallery-previews img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
+.ef-gallery-remove { position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; line-height: 18px; padding: 0; border-radius: 50%; border: 1px solid #b32d2e; background: #fff; color: #b32d2e; cursor: pointer; font-size: 14px; }
+.ef-media-preview img { max-width: 90px; height: auto; margin-left: 10px; vertical-align: middle; border-radius: 4px; }
+.ef-admin-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-top: 20px; max-width: 800px; }
+.ef-admin-card { background: #fff; border: 1px solid #dcdcdc; border-radius: 8px; padding: 18px; display: grid; gap: 6px; }
+.ef-admin-card strong { font-size: 13px; }
+.ef-admin-card span { font-size: 26px; font-weight: 700; color: #E50935; }
+.ef-admin-filter { margin: 14px 0; }
+.ef-admin-filter label { font-weight: 600; }
+.ef-admin-filter select { min-width: 150px; }
+.ef-bulk-bar { display: flex; gap: 8px; align-items: center; margin: 10px 0; }
+.ef-bulk-bar select { min-width: 220px; }
+.ef-status-badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; line-height: 1.6; }
+.ef-status-pending { background: #fff3cd; color: #856404; }
+.ef-status-confirmed { background: #d4edda; color: #155724; }
+.ef-status-rejected { background: #f8d7da; color: #721c24; }
+.ef-status-replied { background: #cce5ff; color: #004085; }
